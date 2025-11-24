@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.GmailClone" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#D32F2F</item>
+        <item name="colorPrimaryVariant">#B71C1C</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="android:statusBarColor">#D32F2F</item>
+    </style>
+</resources>
